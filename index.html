@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Godbless Media Space | Create • Learn • Grow</title>
+  <meta name="description" content="Godbless Media Space helps content creators learn AI image and video creation, discover creative ideas, and grow online.">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f8f7fb;
+      color: #211b2d;
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, #4b167d, #7b2cbf);
+      color: white;
+      padding: 70px 20px 80px;
+      text-align: center;
+    }
+    nav {
+      max-width: 1050px;
+      margin: 0 auto 55px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+    nav strong { font-size: 1.25rem; }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+      font-weight: 600;
+    }
+    .hero { max-width: 800px; margin: auto; }
+    .hero h1 { font-size: clamp(2.2rem, 6vw, 4rem); margin-bottom: 18px; }
+    .hero p { font-size: 1.15rem; opacity: .95; margin-bottom: 28px; }
+    .button {
+      display: inline-block;
+      background: white;
+      color: #5b1b91;
+      padding: 13px 24px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section { max-width: 1050px; margin: auto; padding: 65px 20px; }
+    .section-title { text-align: center; margin-bottom: 35px; }
+    .section-title h2 { font-size: 2rem; margin-bottom: 8px; }
+    .about {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 35px;
+      align-items: center;
+    }
+    .about-card, .card {
+      background: white;
+      padding: 28px;
+      border-radius: 18px;
+      box-shadow: 0 8px 25px rgba(40, 20, 60, .08);
+    }
+    .about-card h3 { color: #6a1b9a; margin-bottom: 12px; }
+    .skills {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+    .card h3 { margin: 12px 0 8px; }
+    .icon { font-size: 2rem; }
+    .card p { color: #625b69; }
+    .contact {
+      background: #eee7f6;
+      text-align: center;
+      border-radius: 22px;
+    }
+    footer {
+      text-align: center;
+      padding: 30px 20px;
+      background: #211b2d;
+      color: white;
+    }
+    @media (max-width: 700px) {
+      nav { flex-direction: column; }
+      nav a { margin: 0 8px; }
+      .about, .skills { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<header id="home">
+  <nav>
+    <strong>Godbless Media Space</strong>
+    <div>
+      <a href="#about">About</a>
+      <a href="#skills">What I Teach</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <div class="hero">
+    <h1>Create. Learn. Grow.</h1>
+    <p>
+      Helping content creators discover creative ideas, create amazing AI images
+      and videos, and build their confidence online.
+    </p>
+    <a class="button" href="#about">Explore My Space</a>
+  </div>
+</header>
+
+<section id="about">
+  <div class="section-title">
+    <h2>About Me</h2>
+    <p>A creative space for learning and inspiration.</p>
+  </div>
+
+  <div class="about">
+    <div class="about-card">
+      <h3>Hello, I'm Godbless 👋</h3>
+      <p>
+        I am a content creator and AI video creation trainer passionate about
+        helping people turn their ideas into engaging digital content.
+      </p>
+    </div>
+
+    <div class="about-card">
+      <h3>My Mission ✨</h3>
+      <p>
+        My goal is to make creative technology easier to understand so that
+        more people can confidently create, learn new skills, and grow their
+        online presence.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="section-title">
+    <h2>What I Teach</h2>
+    <p>Practical skills for today's digital creator.</p>
+  </div>
+
+  <div class="skills">
+    <div class="card">
+      <div class="icon">🤖</div>
+      <h3>AI Image Creation</h3>
+      <p>Learn how to turn creative ideas into beautiful AI-generated images using effective prompts.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🎬</div>
+      <h3>AI Video Creation</h3>
+      <p>Discover how to create engaging AI-powered videos and visual stories for social media.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">📈</div>
+      <h3>Creator Growth</h3>
+      <p>Explore content ideas, creative strategies, and practical tips for growing as a creator.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="contact" style="padding: 45px 25px;">
+    <h2>Let's Create Something Amazing</h2>
+    <p style="margin: 12px 0 22px;">
+      Keep learning, keep creating, and keep growing.
+    </p>
+    <a class="button" href="#home">Back to Top</a>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Godbless Media Space. Created with HTML & CSS.</p>
+</footer>
+
+</body>
+</html>
